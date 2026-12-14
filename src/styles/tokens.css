@@ -1,0 +1,163 @@
+:root {
+  /* Default Fallback (Marketplace — Blueberry Palette) */
+  --mesh-base: linear-gradient(135deg, #E4F0FB 0%, #F4F9FE 48%, #C6E1FA 100%);
+  --orb-1: rgba(181, 215, 246, 0.9);
+  --orb-2: rgba(92, 167, 230, 0.55);
+  --orb-3: rgba(35, 109, 183, 0.28);
+  --orb-4: rgba(228, 240, 251, 0.92);
+
+  --ink-primary: #0A2140;
+  --ink-secondary: #264770;
+  --ink-muted: #4C698E;
+
+  --accent-primary: #236DB7;
+  --accent-primary-hover: #195694;
+  --accent-highlight: #5CA7E6;
+  --accent-soft: #E4F0FB;
+  --accent-soft-2: #B5D7F6;
+  --accent-on-soft: #0A2140;
+
+  --header-bg: rgba(228, 240, 251, 0.78);
+  --nav-active-bg: #0A2140;
+  --nav-active-fg: #FFFFFF;
+  --avatar-grad: linear-gradient(135deg, #236DB7, #5CA7E6);
+
+  --spotlight-bg:
+    radial-gradient(circle at 82% 45%, rgba(92, 167, 230, 0.55) 0%, rgba(181, 215, 246, 0.58) 46%, rgba(235, 244, 255, 0.94) 88%),
+    linear-gradient(125deg, #EDF5FF 0%, #D5E8FD 55%, #B5D7F6 100%);
+  --spotlight-title-ink: #0A2140;
+
+  --vault-bg:
+    radial-gradient(circle at 86% 14%, rgba(132, 156, 245, 0.45), transparent 48%),
+    radial-gradient(circle at 12% 88%, rgba(165, 229, 213, 0.35), transparent 50%),
+    linear-gradient(135deg, #30385B 0%, #1F2540 100%);
+  --vault-accent-text: #A5E5D5;
+  --vault-muted-text: #C9D5FF;
+
+  /* Glass & Elevation */
+  --glass-bg: rgba(255, 255, 255, 0.74);
+  --glass-bg-strong: rgba(255, 255, 255, 0.88);
+  --glass-border: rgba(255, 255, 255, 0.94);
+
+  /* Semantic Status (Consistent AA Contrast) */
+  --status-success-text: #0F766E;
+  --status-success-bg: rgba(230, 247, 245, 0.94);
+  --status-warn-text: #9A4A06;
+  --status-warn-bg: rgba(254, 243, 199, 0.94);
+  --status-error-text: #B8293D;
+  --status-error-bg: rgba(255, 241, 242, 0.95);
+
+  /* Typography */
+  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 9999px;
+
+  --shadow-glass:
+    0 12px 34px -14px rgba(10, 33, 64, 0.14),
+    0 2px 8px rgba(10, 33, 64, 0.04),
+    inset 0 1px 0 rgba(255, 255, 255, 0.88);
+  --shadow-glass-hover:
+    0 24px 48px -16px rgba(10, 33, 64, 0.22),
+    0 4px 12px rgba(10, 33, 64, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.96);
+  --shadow-vault:
+    0 26px 54px -18px rgba(48, 56, 91, 0.36),
+    0 8px 24px -8px rgba(10, 33, 64, 0.24);
+
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Tab 1: Marketplace — Blueberry Palette (Uploaded Image) */
+[data-theme='marketplace'] {
+  --mesh-base: linear-gradient(135deg, #E4F0FB 0%, #F4F9FE 48%, #B5D7F6 100%);
+  --orb-1: rgba(181, 215, 246, 0.95);
+  --orb-2: rgba(92, 167, 230, 0.56);
+  --orb-3: rgba(35, 109, 183, 0.28);
+  --orb-4: rgba(228, 240, 251, 0.95);
+  --ink-primary: #0A2140;
+  --ink-secondary: #264770;
+  --ink-muted: #4C698E;
+  --accent-primary: #236DB7;
+  --accent-primary-hover: #195694;
+  --accent-highlight: #5CA7E6;
+  --accent-soft: #E4F0FB;
+  --accent-soft-2: #B5D7F6;
+  --accent-on-soft: #0A2140;
+  --header-bg: rgba(228, 240, 251, 0.78);
+  --nav-active-bg: #0A2140;
+  --nav-active-fg: #FFFFFF;
+  --avatar-grad: linear-gradient(135deg, #236DB7, #5CA7E6);
+}
+
+/* Tab 2: Wallet — #F5F7FF · #C9D5FF · #849CF5 · #A5E5D5 · #30385B */
+[data-theme='wallet'] {
+  --mesh-base: linear-gradient(135deg, #F5F7FF 0%, #EAEEFF 50%, #E0F7F1 100%);
+  --orb-1: rgba(201, 213, 255, 0.95);
+  --orb-2: rgba(132, 156, 245, 0.6);
+  --orb-3: rgba(165, 229, 213, 0.75);
+  --orb-4: rgba(245, 247, 255, 0.95);
+  --ink-primary: #30385B;
+  --ink-secondary: #48527B;
+  --ink-muted: #646E94;
+  --accent-primary: #30385B;
+  --accent-primary-hover: #222844;
+  --accent-highlight: #849CF5;
+  --accent-soft: #C9D5FF;
+  --accent-soft-2: #A5E5D5;
+  --accent-on-soft: #30385B;
+  --header-bg: rgba(245, 247, 255, 0.8);
+  --nav-active-bg: #30385B;
+  --nav-active-fg: #FFFFFF;
+  --avatar-grad: linear-gradient(135deg, #30385B, #849CF5);
+}
+
+/* Tab 3: My Sessions — #FFF5FA · #EAC8F5 · #BE91E8 · #FFC4AD · #543D65 */
+[data-theme='sessions'] {
+  --mesh-base: linear-gradient(135deg, #FFF5FA 0%, #F8E8FD 50%, #FFEDE4 100%);
+  --orb-1: rgba(234, 200, 245, 0.95);
+  --orb-2: rgba(190, 145, 232, 0.52);
+  --orb-3: rgba(255, 196, 173, 0.78);
+  --orb-4: rgba(255, 245, 250, 0.95);
+  --ink-primary: #543D65;
+  --ink-secondary: #6C5280;
+  --ink-muted: #846A97;
+  --accent-primary: #543D65;
+  --accent-primary-hover: #3F2C4E;
+  --accent-highlight: #BE91E8;
+  --accent-soft: #EAC8F5;
+  --accent-soft-2: #FFC4AD;
+  --accent-on-soft: #543D65;
+  --header-bg: rgba(255, 245, 250, 0.8);
+  --nav-active-bg: #543D65;
+  --nav-active-fg: #FFFFFF;
+  --avatar-grad: linear-gradient(135deg, #543D65, #BE91E8);
+}
+
+/* Tab 4: Mentor Desk — #FFF9E9 · #FFE49A · #F5C65D · #8CAEDB · #263B5A */
+[data-theme='mentor'] {
+  --mesh-base: linear-gradient(135deg, #FFF9E9 0%, #FFF1CE 48%, #EBF2FC 100%);
+  --orb-1: rgba(255, 228, 154, 0.92);
+  --orb-2: rgba(245, 198, 93, 0.56);
+  --orb-3: rgba(140, 174, 219, 0.65);
+  --orb-4: rgba(255, 249, 233, 0.95);
+  --ink-primary: #263B5A;
+  --ink-secondary: #3D5477;
+  --ink-muted: #5A7090;
+  --accent-primary: #263B5A;
+  --accent-primary-hover: #1A2A43;
+  --accent-highlight: #F5C65D;
+  --accent-soft: #FFE49A;
+  --accent-soft-2: #8CAEDB;
+  --accent-on-soft: #263B5A;
+  --header-bg: rgba(255, 249, 233, 0.82);
+  --nav-active-bg: #263B5A;
+  --nav-active-fg: #FFFFFF;
+  --avatar-grad: linear-gradient(135deg, #263B5A, #8CAEDB);
+}
